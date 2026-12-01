@@ -1,0 +1,4 @@
+// Dataset studi kasus: prediksi kelulusan tepat waktu
+const F=['IPK','Kehadiran','Organisasi','Status Kerja'],T='Lulus Tepat Waktu';
+const V={'IPK':['Tinggi','Sedang','Rendah'],'Kehadiran':['Rajin','Jarang'],'Organisasi':['Aktif','Tidak'],'Status Kerja':['Bekerja','Tidak']};
+const D=[['Tinggi','Rajin','Aktif','Tidak','Ya'],['Tinggi','Rajin','Tidak','Tidak','Ya'],['Tinggi','Jarang','Aktif','Bekerja','Tidak'],['Sedang','Rajin','Aktif','Tidak','Ya'],['Sedang','Rajin','Tidak','Bekerja','Ya'],['Sedang','Jarang','Tidak','Bekerja','Tidak'],['Rendah','Rajin','Tidak','Tidak','Tidak'],['Rendah','Jarang','Aktif','Bekerja','Tidak'],['Rendah','Jarang','Tidak','Bekerja','Tidak'],['Tinggi','Rajin','Aktif','Bekerja','Ya'],['Sedang','Rajin','Aktif','Bekerja','Ya'],['Tinggi','Jarang','Tidak','Tidak','Ya'],['Sedang','Jarang','Aktif','Tidak','Ya'],['Rendah','Rajin','Aktif','Bekerja','Ya']].map((r,i)=>({no:i+1,x:Object.fromEntries(F.map((f,j)=>[f,r[j]])),y:r[4]}));

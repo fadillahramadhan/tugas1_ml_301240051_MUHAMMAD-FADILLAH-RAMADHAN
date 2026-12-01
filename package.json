@@ -1,0 +1,7 @@
+{
+  "name": "simulasi-random-forest",
+  "version": "1.0.0",
+  "description": "Web simulasi Random Forest (C4.5) - prediksi kelulusan tepat waktu",
+  "scripts": { "start": "npx serve ." },
+  "license": "MIT"
+}
